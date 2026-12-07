@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: >-
+  Si usás este trabajo, citalo con estos metadatos.
+  If you use this work, please cite it using these metadata.
+type: software
+title: "Fishing port development: teaching model for an artisanal fishing pier in Ushuaia"
+authors:
+  - family-names: Giamportone
+    given-names: Ariel Luján
+    orcid: "https://orcid.org/0009-0000-1607-9743"
+license: MIT
+repository-code: "https://github.com/arielgiamportone/Port_development"
+keywords:
+  - "port engineering"
+  - "artisanal fisheries"
+  - "Ushuaia"
+  - "streamlit"
+references:
+  - type: article
+    title: "Puertos pesqueros: aspectos técnicos para el emplazamiento y construcción de un muelle para la pesca artesanal en Ushuaia"
+    authors:
+      - family-names: Giamportone
+        given-names: Ariel Luján
+    year: 2024
+    doi: "10.13140/RG.2.2.21488.06403"
